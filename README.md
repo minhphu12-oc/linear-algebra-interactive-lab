@@ -1,5 +1,11 @@
 # Đại số tuyến tính · Interactive Lab (TOCB1101 · NEU FDA)
 
+## Học trực tiếp trên web
+
+🌐 **[Mở Đại số tuyến tính · Interactive Lab](https://linear-algebra-interactive-lab.vercel.app/)** — không cần cài đặt.
+
+Tiến độ hoàn thành chủ đề được lưu riêng trong trình duyệt hiện tại.
+
 Nền tảng học **Đại số tuyến tính** trực quan bằng tiếng Việt, được thiết kế mở rộng từ chương trình *Linear Algebra* của Khoa Khoa học Dữ liệu và Trí tuệ Nhân tạo (FDA), Đại học Kinh tế Quốc dân (NEU), kết nối xuyên suốt từ biến đổi hình học cơ bản tới các thuật toán **Machine Learning & AI** hiện đại.
 
 ## Điểm nổi bật của phiên bản mới
